@@ -14,7 +14,7 @@ th{background:#f5f5f5}
 </head>
 <body>
 <h1>ピアノタイル12 プライバシーポリシー</h1>
-<p>最終更新日: 2026年12月8日</p>
+<p>最終更新日: 2026年12月9日</p>
 
 <p>本ポリシーは、スマートフォン向けアプリ「ピアノタイル12」（以下「本アプリ」）における利用者情報の取り扱いを定めるものです。本アプリは個人（Makino Shii）が開発・運営しています。</p>
 
@@ -27,6 +27,7 @@ th{background:#f5f5f5}
 <tr><td>端末情報</td><td>機種、OS のバージョン、言語設定、アプリのバージョン</td></tr>
 <tr><td>おおよその地域</td><td>通信時の IP アドレスから推定される国・地域・市区町村程度の情報（GPS などの正確な位置情報は取得しません）</td></tr>
 <tr><td>ランキング情報</td><td>表示名（初期値は「User#数字」）、アバター、レベル、国、スコア</td></tr>
+<tr><td>メッセージ</td><td>フレンド機能・メッセージで送った文章・スタンプと、送った相手。「AI」バッジのついた AI プレイヤーとのやり取りについては下の「AI プレイヤーについて」をご覧ください</td></tr>
 <tr><td>曲のリクエスト</td><td>曲リクエスト機能で送信した文章と表示名</td></tr>
 <tr><td>通知</td><td>通知の許可の状態と、通知を届けるための通知先ID（Firebase Cloud Messaging のトークン）。「探していた曲が入ったらお知らせ」のために、<strong>検索結果が0件だった検索語と曲リクエストの語</strong>（読みをそろえた形で最大20語）を、通知先ID・国・時差・いつも遊ぶ時間帯と一緒に保存します</td></tr>
 <tr><td>年齢層と好みの傾向</td><td>OS が提供する年齢の範囲（iOS 26 以降の「年齢範囲の共有」、Android の Play 年齢確認シグナル。<strong>本人（お子さまの場合は保護者）が共有を許可した場合のみ</strong>。生年月日ではなく「13〜15歳」のような区分のみ）。また、端末内で数えた、よく遊ぶ曲のジャンル・曲調と、よく遊ぶ時間帯の傾向。これらは利用者全体の傾向の分析とアプリの改善に使います</td></tr>
@@ -55,6 +56,7 @@ th{background:#f5f5f5}
 <tr><td>Amplitude</td><td>Amplitude, Inc.</td><td>利用状況の分析</td></tr>
 <tr><td>Microsoft Clarity</td><td>Microsoft Corporation</td><td>画面操作の分析</td></tr>
 <tr><td>YouTube（YouTube API Services の埋め込みプレーヤー）</td><td>Google LLC</td><td>ゲーム中の曲の再生。プレーヤーの表示中は、YouTube が端末・視聴の情報や Cookie などを取得し、YouTube の広告を表示することがあります</td></tr>
+<tr><td>Claude API</td><td>Anthropic, PBC</td><td>「AI」バッジのついた AI プレイヤーのメッセージの作成。表示名・言語・よく遊ぶ曲やアーティスト・スコアなどのゲーム内の情報と、<strong>同意した場合に限り</strong>利用者が AI プレイヤーに送ったメッセージを送信します</td></tr>
 <tr><td>Amazon Web Services</td><td>Amazon Web Services, Inc.</td><td>楽曲データの配信（利用者を特定する情報は送信しません）</td></tr>
 <tr><td>Apple AdServices</td><td>Apple Inc.</td><td>Apple 広告経由のインストールかどうかの判定（iOS のみ）</td></tr>
 <tr><td>App Store / Google Play の課金</td><td>Apple Inc. / Google LLC</td><td>アプリ内課金の処理</td></tr>
@@ -66,10 +68,14 @@ th{background:#f5f5f5}
 <li>Amplitude: <a href="https://amplitude.com/privacy">https://amplitude.com/privacy</a></li>
 <li>Microsoft: <a href="https://privacy.microsoft.com/">https://privacy.microsoft.com/</a></li>
 <li>Amazon Web Services: <a href="https://aws.amazon.com/privacy/">https://aws.amazon.com/privacy/</a></li>
+<li>Anthropic: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a></li>
 </ul>
 
 <h3>YouTube API Services の利用について</h3>
 <p>本アプリは、ゲーム中の曲の再生に YouTube API Services（YouTube の埋め込みプレーヤー）を利用しています。本アプリで YouTube の動画を再生することにより、利用者は YouTube 利用規約（<a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>）に同意したものとみなされます。YouTube での情報の取り扱いは、Google プライバシーポリシー（<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>）をご確認ください。本アプリは利用者の YouTube アカウントにはアクセスせず、YouTube から利用者の個人情報を受け取ることもありません。</p>
+
+<h3>AI プレイヤーについて</h3>
+<p>メッセージの受信箱には、「AI」バッジのついた AI プレイヤーが表示されることがあります。AI プレイヤーは人ではなく、そのメッセージは Anthropic の Claude で作成しています。最初のあいさつなどの作成には、表示名・言語・よく遊ぶ曲やアーティスト・スコアなどのゲーム内の情報を使います。利用者が AI プレイヤーに書いたメッセージは、初めて送る前にアプリ内で同意をお尋ねし、<strong>同意した場合に限り</strong>返信の作成のために送信します。AI プレイヤーが利用者の個人情報を尋ねたり保存したりすることはありません。AI プレイヤーはブロックでき、ブロックするとメッセージは届かなくなります。</p>
 
 <h2>4. トラッキングと広告</h2>
 <p>iOS では、初回起動時に App Tracking Transparency のダイアログで、他社のアプリやウェブサイトをまたいだトラッキングの許可をお尋ねします。許可しない場合も本アプリは利用でき、広告識別子は取得されません（広告は表示されますが、利用者に合わせたものではなくなります）。許可の有無にかかわらず、アプリの改善のための利用状況の分析（上記 3 の解析サービスへの送信）は行いますが、許可しない場合は、他社のデータと結びつけた広告目的（Google シグナルによる広告のパーソナライズを含む）には使いません。分析への送信は 5 の方法で止められます。設定は iOS の「設定」→「プライバシーとセキュリティ」→「トラッキング」からいつでも変更できます。Android では端末の設定から広告IDの削除・リセットができます。</p>
